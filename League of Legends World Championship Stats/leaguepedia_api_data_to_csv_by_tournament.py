@@ -61,6 +61,20 @@ def get_tournaments(filters, file_prefix):
 
     return [response, file_name]
 
+# Get champions
+def get_champions():
+    response = site.cargo_client.query(
+        tables="Champions=C",
+        fields="C.Name, C.Title, C.ReleaseDate, C.Attributes",
+        limit=300
+    )
+
+    # tournament_formatted = format_string_for_file_name(tournament)
+
+    file_name = "champions.csv"
+
+    return [response, file_name]
+
 
 # Get all participating rosters for a specified tournament
 def get_tournament_rosters(filters, file_prefix):
@@ -169,9 +183,9 @@ def get_scoreboard_games(filters, file_prefix):
             tables="Tournaments=T, ScoreboardGames=SG",
             join_on="T.OverviewPage=SG.OverviewPage",
             fields=("T.OverviewPage, SG.Team1, SG.Team2, SG.WinTeam, SG.LossTeam, SG.DateTime_UTC, SG.GameId, SG.MatchId, SG.N_GameInMatch, SG.Gamename," + 
-                "SG.Team1Score, SG.Team2Score, SG.Winner, SG.Gamelength, SG.Gamelength_Number, SG.Team1Bans, SG.Team2Bans, SG.Team1Picks, SG.Team2Picks," + 
-                "SG.Team1Clouds, SG.Team1Infernals, SG.Team1Mountains, SG.Team1Oceans, SG.Team1Hextechs, SG.Team1Chemtechs, SG.Team1Elders," + 
-                "SG.Team2Clouds, SG.Team2Infernals, SG.Team2Mountains, SG.Team2Oceans, SG.Team2Hextechs, SG.Team2Chemtechs, SG.Team2Elders"),
+                "SG.Team1Score, SG.Team2Score, SG.Winner, SG.Gamelength, SG.Gamelength_Number, SG.Team1Bans, SG.Team2Bans, SG.Team1Picks, SG.Team2Picks"), 
+                # "SG.Team1Clouds, SG.Team1Infernals, SG.Team1Mountains, SG.Team1Oceans, SG.Team1Hextechs, SG.Team1Chemtechs, SG.Team1Elders," + 
+                # "SG.Team2Clouds, SG.Team2Infernals, SG.Team2Mountains, SG.Team2Oceans, SG.Team2Hextechs, SG.Team2Chemtechs, SG.Team2Elders"),
             # fields="T.OverviewPage, SG.*",
             where={filters},
             limit=500,
@@ -258,9 +272,13 @@ def main():
     print(filters)
     print(file_prefix)
 
-    print('Starting get_tournaments')
-    tournaments = get_tournaments(filters, file_prefix)
-    write_to_csv(tournaments[0], tournaments[1])
+    # print('Starting get_tournaments')
+    # tournaments = get_tournaments(filters, file_prefix)
+    # write_to_csv(tournaments[0], tournaments[1])
+    
+    # print('Starting get_champions')
+    # champions = get_champions()
+    # write_to_csv(champions[0], champions[1])
 
     # print('Starting get_tournament_rosters')
     # tournament_rosters = get_tournament_rosters(filters, file_prefix)
@@ -278,8 +296,8 @@ def main():
     # scoreboard_games = get_scoreboard_games(filters, file_prefix)
     # write_to_csv(scoreboard_games[0], scoreboard_games[1])
 
-    # print('Starting get_scoreboard_players')
-    # scoreboard_players = get_scoreboard_players(filters, file_prefix)
-    # write_to_csv(scoreboard_players[0], scoreboard_players[1])
+    print('Starting get_scoreboard_players')
+    scoreboard_players = get_scoreboard_players(filters, file_prefix)
+    write_to_csv(scoreboard_players[0], scoreboard_players[1])
 
 main()
