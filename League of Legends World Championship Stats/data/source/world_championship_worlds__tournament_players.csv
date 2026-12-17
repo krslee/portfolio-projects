@@ -1,15 +1,4 @@
 OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
-,,,,,
-,,,,,
-,,,,,
-,,,,,
-,,,,,
-,,,,,
-,,,,,
-,,,,,
-,,,,,
-,,,,,
-,,,,,
 2014 Season World Championship,ahq eSports Club,1,Prydz,Top,Taiwan
 2014 Season World Championship,ahq eSports Club,2,NAZ (Chen Tien-Chih),Jungle,Taiwan
 2014 Season World Championship,ahq eSports Club,3,westdoor,Mid,Taiwan
@@ -71,6 +60,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2014 Season World Championship,Samsung White,3,PawN,Mid,South Korea
 2014 Season World Championship,Samsung White,4,imp,Bot,South Korea
 2014 Season World Championship,Samsung White,5,Mata,Support,South Korea
+2014 Season World Championship,Samsung White,6,Homme,Coach,South Korea
 2014 Season World Championship,SK Gaming,1,fredy122,Top,United Kingdom
 2014 Season World Championship,SK Gaming,2,Gilius,Jungle,Germany
 2014 Season World Championship,SK Gaming,3,Svenskeren,Jungle,Denmark
@@ -124,6 +114,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2015 Season World Championship,EDward Gaming,5,Deft,Bot,South Korea
 2015 Season World Championship,EDward Gaming,6,Meiko,Support,China
 2015 Season World Championship,EDward Gaming,7,Aaron (Ji Xing),Coach,China
+2015 Season World Championship,EDward Gaming,8,Reapered,Coach,South Korea
 2015 Season World Championship,Flash Wolves,1,Steak,Top,Taiwan
 2015 Season World Championship,Flash Wolves,2,Karsa,Jungle,Taiwan
 2015 Season World Championship,Flash Wolves,3,Maple (Huang Yi-Tang),Mid,Taiwan
@@ -270,6 +261,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2016 Season World Championship,Royal Never Give Up,4,Uzi (Jian Zi-Hao),Bot,China
 2016 Season World Championship,Royal Never Give Up,5,Mata,Support,South Korea
 2016 Season World Championship,Royal Never Give Up,6,Fly (Kim Sang-cheol),Coach,South Korea
+2016 Season World Championship,Royal Never Give Up,7,Sin (Yeon Hyeong-mo),Coach,South Korea
 2016 Season World Championship,Samsung Galaxy,1,CuVee,Top,South Korea
 2016 Season World Championship,Samsung Galaxy,2,Ambition,Jungle,South Korea
 2016 Season World Championship,Samsung Galaxy,3,Crown,Mid,South Korea
@@ -284,6 +276,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2016 Season World Championship,SK Telecom T1,5,Bang,Bot,South Korea
 2016 Season World Championship,SK Telecom T1,6,Wolf (Lee Jae-wan),Support,South Korea
 2016 Season World Championship,SK Telecom T1,7,kkOma,Coach,South Korea
+2016 Season World Championship,SK Telecom T1,8,PoohManDu,Coach,South Korea
 2016 Season World Championship,Splyce,1,Wunder,Top,Denmark
 2016 Season World Championship,Splyce,2,Trashy,Jungle,Denmark
 2016 Season World Championship,Splyce,3,Sencux,Mid,Denmark
@@ -296,6 +289,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2016 Season World Championship,TSM,4,Doublelift,Bot,United States
 2016 Season World Championship,TSM,5,Biofrost,Support,China
 2016 Season World Championship,TSM,6,Parth,Coach,United States
+2017 Season World Championship,,,,,
 2017 Season World Championship/Main Event,ahq eSports Club,1,Ziv (Chen Yi),Top,Taiwan
 2017 Season World Championship/Main Event,ahq eSports Club,2,Mountain (Xue Zhao-Hong),Jungle,Taiwan
 2017 Season World Championship/Main Event,ahq eSports Club,3,Westdoor,Mid,Taiwan
@@ -473,6 +467,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2017 Season World Championship/Play-In,Young Generation,5,BigKoro,Bot,Vietnam
 2017 Season World Championship/Play-In,Young Generation,6,Palette,Support,Vietnam
 2017 Season World Championship/Play-In,Young Generation,7,Koo,Coach,Vietnam
+2018 Season World Championship,,,,,
 2018 Season World Championship/Main Event,100 Thieves,1,Ssumday,Top,South Korea
 2018 Season World Championship/Main Event,100 Thieves,2,AnDa,Jungle,Canada
 2018 Season World Championship/Main Event,100 Thieves,3,Ryu,Mid,South Korea
@@ -654,6 +649,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2018 Season World Championship/Play-In,SuperMassive Esports,4,Zeitnot,Bot,Turkey
 2018 Season World Championship/Play-In,SuperMassive Esports,5,SnowFlower,Support,South Korea
 2018 Season World Championship/Play-In,SuperMassive Esports,6,Irean,Coach,South Korea
+2019 Season World Championship,,,,,
 2019 Season World Championship/Main Event,ahq eSports Club,1,Ziv (Chen Yi),Top,Taiwan
 2019 Season World Championship/Main Event,ahq eSports Club,2,Alex (Chen Yu-Ming),Jungle,Taiwan
 2019 Season World Championship/Main Event,ahq eSports Club,3,Rainbow (Kim Soo-gi),Mid,South Korea
@@ -675,6 +671,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2019 Season World Championship/Main Event,Clutch Gaming,4,Cody Sun,Bot,China
 2019 Season World Championship/Main Event,Clutch Gaming,5,Vulcan (Philippe Laflamme),Support,Canada
 2019 Season World Championship/Main Event,Clutch Gaming,6,Thinkcard,Coach,United States
+2019 Season World Championship/Main Event,Clutch Gaming,7,Rigby,Coach,South Korea
 2019 Season World Championship/Main Event,DAMWON Gaming,1,Nuguri,Top,South Korea
 2019 Season World Championship/Main Event,DAMWON Gaming,2,Canyon,Jungle,South Korea
 2019 Season World Championship/Main Event,DAMWON Gaming,3,ShowMaker,Mid,South Korea
@@ -693,6 +690,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2019 Season World Championship/Main Event,FunPlus Phoenix,4,Lwx,Bot,China
 2019 Season World Championship/Main Event,FunPlus Phoenix,5,Crisp,Support,China
 2019 Season World Championship/Main Event,FunPlus Phoenix,6,WarHorse,Coach,Taiwan
+2019 Season World Championship/Main Event,FunPlus Phoenix,7,Despa1r,Coach,China
 2019 Season World Championship/Main Event,G2 Esports,1,Wunder,Top,Denmark
 2019 Season World Championship/Main Event,G2 Esports,2,Jankos,Jungle,Poland
 2019 Season World Championship/Main Event,G2 Esports,3,Caps,Mid,Denmark
@@ -762,6 +760,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2019 Season World Championship/Play-In,Clutch Gaming,4,Cody Sun,Bot,China
 2019 Season World Championship/Play-In,Clutch Gaming,5,Vulcan (Philippe Laflamme),Support,Canada
 2019 Season World Championship/Play-In,Clutch Gaming,6,Thinkcard,Coach,United States
+2019 Season World Championship/Play-In,Clutch Gaming,7,Rigby,Coach,South Korea
 2019 Season World Championship/Play-In,DAMWON Gaming,1,Nuguri,Top,South Korea
 2019 Season World Championship/Play-In,DAMWON Gaming,2,Canyon,Jungle,South Korea
 2019 Season World Championship/Play-In,DAMWON Gaming,3,ShowMaker,Mid,South Korea
@@ -829,6 +828,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2019 Season World Championship/Play-In,Unicorns of Love.CIS,4,Innaxe,Bot,Bulgaria
 2019 Season World Championship/Play-In,Unicorns of Love.CIS,5,Edward,Support,Armenia
 2019 Season World Championship/Play-In,Unicorns of Love.CIS,6,Sheepy,Coach,Germany
+2020 Season World Championship,,,,,
 2020 Season World Championship/Main Event,DAMWON Gaming,1,Nuguri,Top,South Korea
 2020 Season World Championship/Main Event,DAMWON Gaming,2,Canyon,Jungle,South Korea
 2020 Season World Championship/Main Event,DAMWON Gaming,3,ShowMaker,Mid,South Korea
@@ -836,7 +836,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2020 Season World Championship/Main Event,DAMWON Gaming,5,BeryL,Support,South Korea
 2020 Season World Championship/Main Event,DAMWON Gaming,6,Zefa,Coach,South Korea
 2020 Season World Championship/Main Event,DAMWON Gaming,7,Daeny,Coach,South Korea
-2020 Season World Championship/Main Event,DRX,1,Doran (Choi Hyeon-joon),Top,South Korea
+2020 Season World Championship/Main Event,DRX,1,Doran (Choi Hyeon-jun),Top,South Korea
 2020 Season World Championship/Main Event,DRX,2,Pyosik,Jungle,South Korea
 2020 Season World Championship/Main Event,DRX,3,Chovy,Mid,South Korea
 2020 Season World Championship/Main Event,DRX,4,Deft,Bot,South Korea
@@ -1007,6 +1007,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2020 Season World Championship/Play-In,V3 Esports,4,Archer (Lee Keun-hee),Bot,South Korea
 2020 Season World Championship/Play-In,V3 Esports,5,Raina,Support,Japan
 2020 Season World Championship/Play-In,V3 Esports,6,Son,Coach,South Korea
+2021 Season World Championship,,,,,
 2021 Season World Championship/Main Event,100 Thieves,1,Ssumday,Top,South Korea
 2021 Season World Championship/Main Event,100 Thieves,2,Closer (Can Çelik),Jungle,Turkey
 2021 Season World Championship/Main Event,100 Thieves,3,Abbedagge,Mid,Germany
@@ -1021,6 +1022,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2021 Season World Championship/Main Event,Cloud9,5,Vulcan (Philippe Laflamme),Support,Canada
 2021 Season World Championship/Main Event,Cloud9,6,Mithy,Coach,Spain
 2021 Season World Championship/Main Event,Cloud9,7,Reignover,Coach,South Korea
+2021 Season World Championship/Main Event,Cloud9,8,Veigar v2,Coach,Norway
 2021 Season World Championship/Main Event,DetonatioN FocusMe,1,Evi,Top,Japan
 2021 Season World Championship/Main Event,DetonatioN FocusMe,2,Steal (Mun Geon-yeong),Jungle,South Korea
 2021 Season World Championship/Main Event,DetonatioN FocusMe,3,Aria (Lee Ga-eul),Mid,South Korea
@@ -1132,6 +1134,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2021 Season World Championship/Play-In,Cloud9,5,Vulcan (Philippe Laflamme),Support,Canada
 2021 Season World Championship/Play-In,Cloud9,6,Mithy,Coach,Spain
 2021 Season World Championship/Play-In,Cloud9,7,Reignover,Coach,South Korea
+2021 Season World Championship/Play-In,Cloud9,8,Veigar v2,Coach,Norway
 2021 Season World Championship/Play-In,DetonatioN FocusMe,1,Evi,Top,Japan
 2021 Season World Championship/Play-In,DetonatioN FocusMe,2,Steal (Mun Geon-yeong),Jungle,South Korea
 2021 Season World Championship/Play-In,DetonatioN FocusMe,3,Aria (Lee Ga-eul),Mid,South Korea
@@ -1187,6 +1190,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2021 Season World Championship/Play-In,Unicorns of Love.CIS,5,SaNTaS,Support,Russia
 2021 Season World Championship/Play-In,Unicorns of Love.CIS,6,Sheepy,Coach,Germany
 2021 Season World Championship/Play-In,Unicorns of Love.CIS,7,Invi,Coach,Russia
+2022 Season World Championship,,,,,
 2022 Season World Championship/Main Event,100 Thieves,1,Ssumday,Top,South Korea
 2022 Season World Championship/Main Event,100 Thieves,2,Closer (Can Çelik),Jungle,Turkey
 2022 Season World Championship/Main Event,100 Thieves,3,Abbedagge,Mid,Germany
@@ -1201,6 +1205,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2022 Season World Championship/Main Event,Cloud9,5,Zven,Support,Denmark
 2022 Season World Championship/Main Event,Cloud9,6,Max Waldo,Coach,United States
 2022 Season World Championship/Main Event,Cloud9,7,Reven (Seong Sang-hyeon),Coach,South Korea
+2022 Season World Championship/Main Event,Cloud9,8,Veigar v2,Coach,Norway
 2022 Season World Championship/Main Event,CTBC Flying Oyster,1,Rest,Top,Taiwan
 2022 Season World Championship/Main Event,CTBC Flying Oyster,2,Gemini,Jungle,Taiwan
 2022 Season World Championship/Main Event,CTBC Flying Oyster,3,Mission,Mid,Taiwan
@@ -1257,7 +1262,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2022 Season World Championship/Main Event,GAM Esports,4,Sty1e,Bot,Vietnam
 2022 Season World Championship/Main Event,GAM Esports,5,Bie,Support,Vietnam
 2022 Season World Championship/Main Event,GAM Esports,6,JackieWind,Coach,Vietnam
-2022 Season World Championship/Main Event,Gen.G,1,Doran (Choi Hyeon-joon),Top,South Korea
+2022 Season World Championship/Main Event,Gen.G,1,Doran (Choi Hyeon-jun),Top,South Korea
 2022 Season World Championship/Main Event,Gen.G,2,Peanut,Jungle,South Korea
 2022 Season World Championship/Main Event,Gen.G,3,Chovy,Mid,South Korea
 2022 Season World Championship/Main Event,Gen.G,4,Ruler,Bot,South Korea
@@ -1285,6 +1290,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2022 Season World Championship/Main Event,Royal Never Give Up,5,Ming (Shi Sen-Ming),Support,China
 2022 Season World Championship/Main Event,Royal Never Give Up,6,KenZhu,Coach,China
 2022 Season World Championship/Main Event,Royal Never Give Up,7,Tabe,Coach,Hong Kong
+2022 Season World Championship/Main Event,Royal Never Give Up,8,Xiaobai,Coach,China
 2022 Season World Championship/Main Event,T1,1,Zeus,Top,South Korea
 2022 Season World Championship/Main Event,T1,2,Oner,Jungle,South Korea
 2022 Season World Championship/Main Event,T1,3,Faker,Mid,South Korea
@@ -1376,12 +1382,15 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2022 Season World Championship/Play-In,Royal Never Give Up,5,Ming (Shi Sen-Ming),Support,China
 2022 Season World Championship/Play-In,Royal Never Give Up,6,KenZhu,Coach,China
 2022 Season World Championship/Play-In,Royal Never Give Up,7,Tabe,Coach,Hong Kong
+2022 Season World Championship/Play-In,Royal Never Give Up,8,Xiaobai,Coach,China
 2022 Season World Championship/Play-In,Saigon Buffalo,1,Hasmed,Top,Vietnam
 2022 Season World Championship/Play-In,Saigon Buffalo,2,BeanJ,Jungle,Vietnam
 2022 Season World Championship/Play-In,Saigon Buffalo,3,Froggy,Mid,Vietnam
 2022 Season World Championship/Play-In,Saigon Buffalo,4,Shogun (Nguyễn Văn Huy),Bot,Vietnam
 2022 Season World Championship/Play-In,Saigon Buffalo,5,Taki (Đinh Anh Tài),Support,Vietnam
 2022 Season World Championship/Play-In,Saigon Buffalo,6,Ren,Coach,Vietnam
+2022 Season World Championship/Play-In,Saigon Buffalo,7,Ciel (Trần Tiến Thịnh),Coach,Vietnam
+2023 Season World Championship,,,,,
 2023 Season World Championship/Main Event,Bilibili Gaming,1,Bin (Chen Ze-Bin),Top,China
 2023 Season World Championship/Main Event,Bilibili Gaming,2,XUN,Jungle,China
 2023 Season World Championship/Main Event,Bilibili Gaming,3,Yagao,Mid,China
@@ -1396,6 +1405,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2023 Season World Championship/Main Event,Cloud9,5,Zven,Support,Denmark
 2023 Season World Championship/Main Event,Cloud9,6,Mithy,Coach,Spain
 2023 Season World Championship/Main Event,Cloud9,7,Duffman,Coach,United Kingdom
+2023 Season World Championship/Main Event,Cloud9,8,Veigar v2,Coach,Norway
 2023 Season World Championship/Main Event,Dplus Kia,1,Canna,Top,South Korea
 2023 Season World Championship/Main Event,Dplus Kia,2,Canyon,Jungle,South Korea
 2023 Season World Championship/Main Event,Dplus Kia,3,ShowMaker,Mid,South Korea
@@ -1423,7 +1433,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2023 Season World Championship/Main Event,GAM Esports,5,Palette,Support,Vietnam
 2023 Season World Championship/Main Event,GAM Esports,6,Hankay,Coach,Vietnam
 2023 Season World Championship/Main Event,GAM Esports,7,Rei,Coach,Vietnam
-2023 Season World Championship/Main Event,Gen.G,1,Doran (Choi Hyeon-joon),Top,South Korea
+2023 Season World Championship/Main Event,Gen.G,1,Doran (Choi Hyeon-jun),Top,South Korea
 2023 Season World Championship/Main Event,Gen.G,2,Peanut,Jungle,South Korea
 2023 Season World Championship/Main Event,Gen.G,3,Chovy,Mid,South Korea
 2023 Season World Championship/Main Event,Gen.G,4,Peyz,Bot,South Korea
@@ -1458,6 +1468,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2023 Season World Championship/Main Event,MAD Lions,5,Hylissang,Support,Bulgaria
 2023 Season World Championship/Main Event,MAD Lions,6,Pad,Coach,Denmark
 2023 Season World Championship/Main Event,MAD Lions,7,Viking (Jake Ainsworth),Coach,United Kingdom
+2023 Season World Championship/Main Event,MAD Lions,8,Zeph,Coach,France
 2023 Season World Championship/Main Event,NRG,1,Dhokla,Top,United States
 2023 Season World Championship/Main Event,NRG,2,Contractz,Jungle,United States
 2023 Season World Championship/Main Event,NRG,3,Palafox,Mid,United States
@@ -1534,6 +1545,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2023 Season World Championship/Play-In,PSG Talon,5,Woody,Support,Taiwan
 2023 Season World Championship/Play-In,PSG Talon,6,CorGi,Coach,Taiwan
 2023 Season World Championship/Play-In,PSG Talon,7,Zero (Chung Chen-Hua),Coach,Taiwan
+2023 Season World Championship/Play-In,PSG Talon,8,Maru (Lee Sang-hun),Coach,South Korea
 2023 Season World Championship/Play-In,Team BDS,1,Adam (Adam Maanane),Top,France
 2023 Season World Championship/Play-In,Team BDS,2,Sheo,Jungle,France
 2023 Season World Championship/Play-In,Team BDS,3,nuc,Mid,France
@@ -1562,6 +1574,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2023 Worlds Qualifying Series,Team BDS,5,Labrov,Support,Greece
 2023 Worlds Qualifying Series,Team BDS,6,GotoOne,Coach,France
 2023 Worlds Qualifying Series,Team BDS,7,Striker (Yanis Kella),Coach,France
+2024 Season World Championship,,,,,
 2024 Season World Championship/Main Event,Bilibili Gaming,1,Bin (Chen Ze-Bin),Top,China
 2024 Season World Championship/Main Event,Bilibili Gaming,2,Wei (Yan Yang-Wei),Jungle,China
 2024 Season World Championship/Main Event,Bilibili Gaming,3,XUN,Jungle,China
@@ -1571,6 +1584,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2024 Season World Championship/Main Event,Bilibili Gaming,7,BigWei,Coach,Taiwan
 2024 Season World Championship/Main Event,Bilibili Gaming,8,Xiasu,Coach,China
 2024 Season World Championship/Main Event,Bilibili Gaming,9,Easyhoon,Coach,South Korea
+2024 Season World Championship/Main Event,Bilibili Gaming,10,Fury (Lee Jin-yong),Coach,South Korea
 2024 Season World Championship/Main Event,Dplus Kia,1,Kingen,Top,South Korea
 2024 Season World Championship/Main Event,Dplus Kia,2,Lucid (Choi Yong-hyeok),Jungle,South Korea
 2024 Season World Championship/Main Event,Dplus Kia,3,ShowMaker,Mid,South Korea
@@ -1586,6 +1600,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2024 Season World Championship/Main Event,FlyQuest,5,Busio,Support,United States
 2024 Season World Championship/Main Event,FlyQuest,6,Nukeduck,Coach,Norway
 2024 Season World Championship/Main Event,FlyQuest,7,Mithy,Coach,Spain
+2024 Season World Championship/Main Event,FlyQuest,8,Arrow,Coach,South Korea
 2024 Season World Championship/Main Event,Fnatic,1,Oscarinin,Top,Spain
 2024 Season World Championship/Main Event,Fnatic,2,Razork,Jungle,Spain
 2024 Season World Championship/Main Event,Fnatic,3,Humanoid,Mid,Czech Republic
@@ -1593,6 +1608,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2024 Season World Championship/Main Event,Fnatic,5,Jun (Yoon Se-jun),Support,South Korea
 2024 Season World Championship/Main Event,Fnatic,6,Nightshare,Coach,Czech Republic
 2024 Season World Championship/Main Event,Fnatic,7,Gaax,Coach,Spain
+2024 Season World Championship/Main Event,Fnatic,8,Hidon,Coach,Denmark
 2024 Season World Championship/Main Event,G2 Esports,1,BrokenBlade,Top,Germany
 2024 Season World Championship/Main Event,G2 Esports,2,Yike,Jungle,Sweden
 2024 Season World Championship/Main Event,G2 Esports,3,Caps,Mid,Denmark
@@ -1615,7 +1631,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2024 Season World Championship/Main Event,Gen.G,5,Lehends,Support,South Korea
 2024 Season World Championship/Main Event,Gen.G,6,KIM (Kim Jeong-soo),Coach,South Korea
 2024 Season World Championship/Main Event,Gen.G,7,Helper (Kwon Yeong-jae),Coach,South Korea
-2024 Season World Championship/Main Event,Hanwha Life Esports,1,Doran (Choi Hyeon-joon),Top,South Korea
+2024 Season World Championship/Main Event,Hanwha Life Esports,1,Doran (Choi Hyeon-jun),Top,South Korea
 2024 Season World Championship/Main Event,Hanwha Life Esports,2,Peanut,Jungle,South Korea
 2024 Season World Championship/Main Event,Hanwha Life Esports,3,Zeka (Kim Geon-woo),Mid,South Korea
 2024 Season World Championship/Main Event,Hanwha Life Esports,4,Viper (Park Do-hyeon),Bot,South Korea
@@ -1650,6 +1666,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2024 Season World Championship/Main Event,PSG Talon,5,Woody,Support,Taiwan
 2024 Season World Championship/Main Event,PSG Talon,6,CorGi,Coach,Taiwan
 2024 Season World Championship/Main Event,PSG Talon,7,Zero (Chung Chen-Hua),Coach,Taiwan
+2024 Season World Championship/Main Event,PSG Talon,8,Maru (Lee Sang-hun),Coach,South Korea
 2024 Season World Championship/Main Event,T1,1,Zeus,Top,South Korea
 2024 Season World Championship/Main Event,T1,2,Oner,Jungle,South Korea
 2024 Season World Championship/Main Event,T1,3,Faker,Mid,South Korea
@@ -1700,6 +1717,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2024 Season World Championship/Play-In,GAM Esports,5,Elio,Support,Vietnam
 2024 Season World Championship/Play-In,GAM Esports,6,Archie (Trần Minh Nhựt),Coach,Vietnam
 2024 Season World Championship/Play-In,GAM Esports,7,Hype (Trần Hữu Toàn),Coach,Vietnam
+2024 Season World Championship/Play-In,GAM Esports,8,Bigkoro,Coach,Vietnam
 2024 Season World Championship/Play-In,MAD Lions KOI,1,Myrwn,Top,Spain
 2024 Season World Championship/Play-In,MAD Lions KOI,2,Elyoya,Jungle,Spain
 2024 Season World Championship/Play-In,MAD Lions KOI,3,Fresskowy,Mid,Poland
@@ -1728,6 +1746,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2024 Season World Championship/Play-In,PSG Talon,5,Woody,Support,Taiwan
 2024 Season World Championship/Play-In,PSG Talon,6,CorGi,Coach,Taiwan
 2024 Season World Championship/Play-In,PSG Talon,7,Zero (Chung Chen-Hua),Coach,Taiwan
+2024 Season World Championship/Play-In,PSG Talon,8,Maru (Lee Sang-hun),Coach,South Korea
 2024 Season World Championship/Play-In,Vikings Esports (2023 Vietnamese Team),1,Nanaue (Phùng Đức Tài),Top,Vietnam
 2024 Season World Championship/Play-In,Vikings Esports (2023 Vietnamese Team),2,Gury,Jungle,Vietnam
 2024 Season World Championship/Play-In,Vikings Esports (2023 Vietnamese Team),3,Kati,Mid,Vietnam
@@ -1735,6 +1754,8 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2024 Season World Championship/Play-In,Vikings Esports (2023 Vietnamese Team),5,Bie,Support,Vietnam
 2024 Season World Championship/Play-In,Vikings Esports (2023 Vietnamese Team),6,SofM,Coach,Vietnam
 2024 Season World Championship/Play-In,Vikings Esports (2023 Vietnamese Team),7,Hankay,Coach,Vietnam
+2024 Season World Championship/Play-In,Vikings Esports (2023 Vietnamese Team),8,Suga,Coach,Vietnam
+2025 Season World Championship,,,,,
 2025 Season World Championship/Main Event,100 Thieves,1,Dhokla,Top,United States
 2025 Season World Championship/Main Event,100 Thieves,2,River (Kim Dong-woo),Jungle,South Korea
 2025 Season World Championship/Main Event,100 Thieves,3,Quid,Mid,South Korea
@@ -1757,6 +1778,8 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2025 Season World Championship/Main Event,Bilibili Gaming,6,ON,Support,China
 2025 Season World Championship/Main Event,Bilibili Gaming,7,BigWei,Coach,Taiwan
 2025 Season World Championship/Main Event,Bilibili Gaming,8,Easyhoon,Coach,South Korea
+2025 Season World Championship/Main Event,Bilibili Gaming,9,KaKAO,Coach,South Korea
+2025 Season World Championship/Main Event,Bilibili Gaming,10,LvMao,Coach,China
 2025 Season World Championship/Main Event,CTBC Flying Oyster,1,Driver,Top,Taiwan
 2025 Season World Championship/Main Event,CTBC Flying Oyster,2,Rest,Top,Taiwan
 2025 Season World Championship/Main Event,CTBC Flying Oyster,3,JunJia,Jungle,Taiwan
@@ -1772,6 +1795,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2025 Season World Championship/Main Event,FlyQuest,5,Busio,Support,United States
 2025 Season World Championship/Main Event,FlyQuest,6,Nukeduck,Coach,Norway
 2025 Season World Championship/Main Event,FlyQuest,7,Mithy,Coach,Spain
+2025 Season World Championship/Main Event,FlyQuest,8,Arrow,Coach,South Korea
 2025 Season World Championship/Main Event,Fnatic,1,Oscarinin,Top,Spain
 2025 Season World Championship/Main Event,Fnatic,2,Razork,Jungle,Spain
 2025 Season World Championship/Main Event,Fnatic,3,Poby,Mid,South Korea
@@ -1794,6 +1818,7 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2025 Season World Championship/Main Event,Gen.G,5,Duro,Support,South Korea
 2025 Season World Championship/Main Event,Gen.G,6,KIM (Kim Jeong-soo),Coach,South Korea
 2025 Season World Championship/Main Event,Gen.G,7,Helper (Kwon Yeong-jae),Coach,South Korea
+2025 Season World Championship/Main Event,Gen.G,8,Lyn,Coach,South Korea
 2025 Season World Championship/Main Event,Hanwha Life Esports,1,Zeus,Top,South Korea
 2025 Season World Championship/Main Event,Hanwha Life Esports,2,Peanut,Jungle,South Korea
 2025 Season World Championship/Main Event,Hanwha Life Esports,3,Zeka (Kim Geon-woo),Mid,South Korea
@@ -1801,13 +1826,15 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2025 Season World Championship/Main Event,Hanwha Life Esports,5,Delight,Support,South Korea
 2025 Season World Championship/Main Event,Hanwha Life Esports,6,DanDy,Coach,South Korea
 2025 Season World Championship/Main Event,Hanwha Life Esports,7,Mowgli,Coach,South Korea
+2025 Season World Championship/Main Event,Hanwha Life Esports,8,Shine (Shin Dong-wook),Coach,South Korea
 2025 Season World Championship/Main Event,KT Rolster,1,PerfecT (Lee Seung-min),Top,South Korea
 2025 Season World Championship/Main Event,KT Rolster,2,Cuzz,Jungle,South Korea
 2025 Season World Championship/Main Event,KT Rolster,3,Bdd,Mid,South Korea
 2025 Season World Championship/Main Event,KT Rolster,4,deokdam,Bot,South Korea
 2025 Season World Championship/Main Event,KT Rolster,5,Peter (Jeong Yoon-su),Support,South Korea
 2025 Season World Championship/Main Event,KT Rolster,6,Score,Coach,South Korea
-2025 Season World Championship/Main Event,KT Rolster,7,Sonstar,Coach,South Korea
+2025 Season World Championship/Main Event,KT Rolster,7,Museong,Coach,South Korea
+2025 Season World Championship/Main Event,KT Rolster,8,Sonstar,Coach,South Korea
 2025 Season World Championship/Main Event,Movistar KOI,1,Myrwn,Top,Spain
 2025 Season World Championship/Main Event,Movistar KOI,2,Elyoya,Jungle,Spain
 2025 Season World Championship/Main Event,Movistar KOI,3,Jojopyun,Mid,Canada
@@ -1822,7 +1849,8 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2025 Season World Championship/Main Event,PSG Talon,5,Woody,Support,Taiwan
 2025 Season World Championship/Main Event,PSG Talon,6,CorGi,Coach,Taiwan
 2025 Season World Championship/Main Event,PSG Talon,7,Zero (Chung Chen-Hua),Coach,Taiwan
-2025 Season World Championship/Main Event,T1,1,Doran (Choi Hyeon-joon),Top,South Korea
+2025 Season World Championship/Main Event,PSG Talon,8,Maru (Lee Sang-hun),Coach,South Korea
+2025 Season World Championship/Main Event,T1,1,Doran (Choi Hyeon-jun),Top,South Korea
 2025 Season World Championship/Main Event,T1,2,Oner,Jungle,South Korea
 2025 Season World Championship/Main Event,T1,3,Faker,Mid,South Korea
 2025 Season World Championship/Main Event,T1,4,Gumayusi,Bot,South Korea
@@ -1845,13 +1873,15 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2025 Season World Championship/Main Event,Top Esports,5,Hang,Support,China
 2025 Season World Championship/Main Event,Top Esports,6,Homme,Coach,South Korea
 2025 Season World Championship/Main Event,Top Esports,7,Ggoong,Coach,South Korea
+2025 Season World Championship/Main Event,Top Esports,8,Ben,Coach,South Korea
 2025 Season World Championship/Main Event,Vivo Keyd Stars,1,Boal,Top,Brazil
 2025 Season World Championship/Main Event,Vivo Keyd Stars,2,Disamis,Jungle,Brazil
 2025 Season World Championship/Main Event,Vivo Keyd Stars,3,Mireu,Mid,South Korea
 2025 Season World Championship/Main Event,Vivo Keyd Stars,4,Morttheus,Bot,Brazil
 2025 Season World Championship/Main Event,Vivo Keyd Stars,5,Trymbi,Support,Poland
 2025 Season World Championship/Main Event,Vivo Keyd Stars,6,SeeEl,Coach,South Korea
-2025 Season World Championship/Main Event,Vivo Keyd Stars,7,Smiley (Ludvig Granquist),Coach,Sweden
+2025 Season World Championship/Main Event,Vivo Keyd Stars,7,Benvi,Coach,Australia
+2025 Season World Championship/Main Event,Vivo Keyd Stars,8,Smiley (Ludvig Granquist),Coach,Sweden
 2025 Season World Championship/Play-In,Invictus Gaming,1,TheShy,Top,South Korea
 2025 Season World Championship/Play-In,Invictus Gaming,2,Wei (Yan Yang-Wei),Jungle,China
 2025 Season World Championship/Play-In,Invictus Gaming,3,Rookie,Mid,South Korea
@@ -1859,13 +1889,172 @@ OverviewPage,Team,N PlayerInTeam,Player,Role,Flag
 2025 Season World Championship/Play-In,Invictus Gaming,5,Meiko,Support,China
 2025 Season World Championship/Play-In,Invictus Gaming,6,Daeny,Coach,South Korea
 2025 Season World Championship/Play-In,Invictus Gaming,7,Mafa,Coach,South Korea
-2025 Season World Championship/Play-In,T1,1,Doran (Choi Hyeon-joon),Top,South Korea
+2025 Season World Championship/Play-In,T1,1,Doran (Choi Hyeon-jun),Top,South Korea
 2025 Season World Championship/Play-In,T1,2,Oner,Jungle,South Korea
 2025 Season World Championship/Play-In,T1,3,Faker,Mid,South Korea
 2025 Season World Championship/Play-In,T1,4,Gumayusi,Bot,South Korea
 2025 Season World Championship/Play-In,T1,5,Keria,Support,South Korea
-2025 Season World Championship/Play-In,T1,6,Tom (Im Jae-hyeon),Coach,South Korea
-2025 Season World Championship/Play-In,T1,7,Mata,Coach,South Korea
+2025 Season World Championship/Play-In,T1,6,kkOma,Coach,South Korea
+2025 Season World Championship/Play-In,T1,7,Tom (Im Jae-hyeon),Coach,South Korea
+2025 Season World Championship/Play-In,T1,8,Mata,Coach,South Korea
+2026 Season World Championship,,,,,
+2026 Season World Championship/Main Event,Anyone's Legend,1,Breathe,Top,China
+2026 Season World Championship/Main Event,Anyone's Legend,2,Tarzan (Lee Seung-yong),Jungle,South Korea
+2026 Season World Championship/Main Event,Anyone's Legend,3,Shanks,Mid,China
+2026 Season World Championship/Main Event,Anyone's Legend,4,Hope (Wang Jie),Bot,China
+2026 Season World Championship/Main Event,Anyone's Legend,5,Kael (Kim Jin-hong),Support,South Korea
+2026 Season World Championship/Main Event,Anyone's Legend,6,BigWei,Coach,Taiwan
+2026 Season World Championship/Main Event,Anyone's Legend,7,Teacherma,Coach,China
+2026 Season World Championship/Main Event,Bilibili Gaming,1,Bin (Chen Ze-Bin),Top,China
+2026 Season World Championship/Main Event,Bilibili Gaming,2,Xun,Jungle,China
+2026 Season World Championship/Main Event,Bilibili Gaming,3,Knight (Zhuo Ding),Mid,China
+2026 Season World Championship/Main Event,Bilibili Gaming,4,Viper (Park Do-hyeon),Bot,South Korea
+2026 Season World Championship/Main Event,Bilibili Gaming,5,ON,Support,China
+2026 Season World Championship/Main Event,Bilibili Gaming,6,Daeny,Coach,South Korea
+2026 Season World Championship/Main Event,Bilibili Gaming,7,Chieh,Coach,Taiwan
+2026 Season World Championship/Main Event,Bilibili Gaming,8,Ben,Coach,South Korea
+2026 Season World Championship/Main Event,Bilibili Gaming,9,zyb,Coach,China
+2026 Season World Championship/Main Event,CTBC Flying Oyster,1,Rest,Top,Taiwan
+2026 Season World Championship/Main Event,CTBC Flying Oyster,2,Shad0w,Jungle,Italy
+2026 Season World Championship/Main Event,CTBC Flying Oyster,3,POUT,Mid,South Korea
+2026 Season World Championship/Main Event,CTBC Flying Oyster,4,Doggo,Bot,Taiwan
+2026 Season World Championship/Main Event,CTBC Flying Oyster,5,Kino,Support,Taiwan
+2026 Season World Championship/Main Event,CTBC Flying Oyster,6,Chawy,Coach,Singapore
+2026 Season World Championship/Main Event,CTBC Flying Oyster,7,Wulala,Coach,Taiwan
+2026 Season World Championship/Main Event,Dplus Kia,1,Siwoo,Top,South Korea
+2026 Season World Championship/Main Event,Dplus Kia,2,Lucid (Choi Yong-hyeok),Jungle,South Korea
+2026 Season World Championship/Main Event,Dplus Kia,3,ShowMaker,Mid,South Korea
+2026 Season World Championship/Main Event,Dplus Kia,4,Smash (Shin Geum-jae),Bot,South Korea
+2026 Season World Championship/Main Event,Dplus Kia,5,Career,Support,South Korea
+2026 Season World Championship/Main Event,Dplus Kia,6,CvMax,Coach,South Korea
+2026 Season World Championship/Main Event,Dplus Kia,7,PoohManDu,Coach,South Korea
+2026 Season World Championship/Main Event,Dplus Kia,8,Hachani,Coach,South Korea
+2026 Season World Championship/Main Event,G2 Esports,1,BrokenBlade,Top,Germany
+2026 Season World Championship/Main Event,G2 Esports,2,SkewMond,Jungle,France
+2026 Season World Championship/Main Event,G2 Esports,3,Caps,Mid,Denmark
+2026 Season World Championship/Main Event,G2 Esports,4,Hans Sama,Bot,France
+2026 Season World Championship/Main Event,G2 Esports,5,Labrov,Support,Greece
+2026 Season World Championship/Main Event,G2 Esports,6,Perkz,Coach,Croatia
+2026 Season World Championship/Main Event,G2 Esports,7,Memento,Coach,Sweden
+2026 Season World Championship/Main Event,G2 Esports,8,Rodrigo,Coach,Portugal
+2026 Season World Championship/Main Event,Gen.G,1,Kiin,Top,South Korea
+2026 Season World Championship/Main Event,Gen.G,2,Canyon,Jungle,South Korea
+2026 Season World Championship/Main Event,Gen.G,3,Chovy,Mid,South Korea
+2026 Season World Championship/Main Event,Gen.G,4,Ruler,Bot,South Korea
+2026 Season World Championship/Main Event,Gen.G,5,Duro,Support,South Korea
+2026 Season World Championship/Main Event,Gen.G,6,Ryu,Coach,South Korea
+2026 Season World Championship/Main Event,Gen.G,7,Lyn,Coach,South Korea
+2026 Season World Championship/Main Event,Gen.G,8,Nova (Park Chan-ho),Coach,South Korea
+2026 Season World Championship/Main Event,Hanwha Life Esports,1,Zeus,Top,South Korea
+2026 Season World Championship/Main Event,Hanwha Life Esports,2,Kanavi,Jungle,South Korea
+2026 Season World Championship/Main Event,Hanwha Life Esports,3,Zeka (Kim Geon-woo),Mid,South Korea
+2026 Season World Championship/Main Event,Hanwha Life Esports,4,Gumayusi,Bot,South Korea
+2026 Season World Championship/Main Event,Hanwha Life Esports,5,Delight,Support,South Korea
+2026 Season World Championship/Main Event,Hanwha Life Esports,6,Homme,Coach,South Korea
+2026 Season World Championship/Main Event,Hanwha Life Esports,7,Mowgli,Coach,South Korea
+2026 Season World Championship/Main Event,Hanwha Life Esports,8,Sin (Yeon Hyeong-mo),Coach,South Korea
+2026 Season World Championship/Main Event,Invictus Gaming,1,TheShy,Top,South Korea
+2026 Season World Championship/Main Event,Invictus Gaming,2,Wei (Yan Yang-Wei),Jungle,China
+2026 Season World Championship/Main Event,Invictus Gaming,3,Rookie,Mid,South Korea
+2026 Season World Championship/Main Event,Invictus Gaming,4,JiaQi,Bot,China
+2026 Season World Championship/Main Event,Invictus Gaming,5,Meiko,Support,China
+2026 Season World Championship/Main Event,Invictus Gaming,6,Kezman,Coach,South Korea
+2026 Season World Championship/Main Event,Invictus Gaming,7,Helper (Kwon Yeong-jae),Coach,South Korea
+2026 Season World Championship/Main Event,Invictus Gaming,8,Chengz,Coach,China
+2026 Season World Championship/Main Event,Invictus Gaming,9,Fury (Lee Jin-yong),Coach,South Korea
+2026 Season World Championship/Main Event,Karmine Corp,1,Canna,Top,South Korea
+2026 Season World Championship/Main Event,Karmine Corp,2,Yike,Jungle,Sweden
+2026 Season World Championship/Main Event,Karmine Corp,3,kyeahoo,Mid,South Korea
+2026 Season World Championship/Main Event,Karmine Corp,4,Caliste,Bot,France
+2026 Season World Championship/Main Event,Karmine Corp,5,Busio,Support,United States
+2026 Season World Championship/Main Event,Karmine Corp,6,Reapered,Coach,South Korea
+2026 Season World Championship/Main Event,Karmine Corp,7,Zeph,Coach,France
+2026 Season World Championship/Main Event,LØS,1,Zest (Kim Dong-min),Top,South Korea
+2026 Season World Championship/Main Event,LØS,2,Curse (Raí Yamada),Jungle,Brazil
+2026 Season World Championship/Main Event,LØS,3,Feisty,Mid,South Korea
+2026 Season World Championship/Main Event,LØS,4,Duduhh,Bot,Brazil
+2026 Season World Championship/Main Event,LØS,5,Ackerman (Gabriel Aparicio),Support,Argentina
+2026 Season World Championship/Main Event,LØS,6,Enatron,Coach,Greece
+2026 Season World Championship/Main Event,LØS,7,Invokid,Coach,Turkey
+2026 Season World Championship/Main Event,LØS,8,Brandão,Coach,Brazil
+2026 Season World Championship/Main Event,LYON (2024 American Team),1,Dhokla,Top,United States
+2026 Season World Championship/Main Event,LYON (2024 American Team),2,Inspired,Jungle,Poland
+2026 Season World Championship/Main Event,LYON (2024 American Team),3,Saint (Kang Sung-in),Mid,South Korea
+2026 Season World Championship/Main Event,LYON (2024 American Team),4,Berserker (Kim Min-cheol),Bot,South Korea
+2026 Season World Championship/Main Event,LYON (2024 American Team),5,Isles,Support,Australia
+2026 Season World Championship/Main Event,LYON (2024 American Team),6,Reignover,Coach,South Korea
+2026 Season World Championship/Main Event,LYON (2024 American Team),7,Rigby,Coach,South Korea
+2026 Season World Championship/Main Event,Movistar KOI,1,Myrwn,Top,Spain
+2026 Season World Championship/Main Event,Movistar KOI,2,Elyoya,Jungle,Spain
+2026 Season World Championship/Main Event,Movistar KOI,3,Jojopyun,Mid,Canada
+2026 Season World Championship/Main Event,Movistar KOI,4,Supa,Bot,Spain
+2026 Season World Championship/Main Event,Movistar KOI,5,Alvaro (Álvaro Fernández),Support,Spain
+2026 Season World Championship/Main Event,Movistar KOI,6,Melzhet,Coach,Spain
+2026 Season World Championship/Main Event,Movistar KOI,7,Alphari,Coach,United Kingdom
+2026 Season World Championship/Main Event,Movistar KOI,8,Independent,Coach,Spain
+2026 Season World Championship/Main Event,T1,1,Doran (Choi Hyeon-jun),Top,South Korea
+2026 Season World Championship/Main Event,T1,2,Oner,Jungle,South Korea
+2026 Season World Championship/Main Event,T1,3,Faker,Mid,South Korea
+2026 Season World Championship/Main Event,T1,4,Peyz,Bot,South Korea
+2026 Season World Championship/Main Event,T1,5,Keria,Support,South Korea
+2026 Season World Championship/Main Event,T1,6,Tom (Im Jae-hyeon),Coach,South Korea
+2026 Season World Championship/Main Event,T1,7,Easyhoon,Coach,South Korea
+2026 Season World Championship/Main Event,T1,8,Mata,Coach,South Korea
+2026 Season World Championship/Main Event,Team Liquid,1,Morgan,Top,South Korea
+2026 Season World Championship/Main Event,Team Liquid,2,Josedeodo,Jungle,Argentina
+2026 Season World Championship/Main Event,Team Liquid,3,Quid,Mid,South Korea
+2026 Season World Championship/Main Event,Team Liquid,4,Yeon (Sean Sung),Bot,United States
+2026 Season World Championship/Main Event,Team Liquid,5,CoreJJ,Support,South Korea
+2026 Season World Championship/Main Event,Team Liquid,6,Spawn (Jake Tiberi),Coach,Australia
+2026 Season World Championship/Main Event,Team Liquid,7,Spookz,Coach,Australia
+2026 Season World Championship/Main Event,Team Secret Whales,1,Pun,Top,Vietnam
+2026 Season World Championship/Main Event,Team Secret Whales,2,Hizto,Jungle,Vietnam
+2026 Season World Championship/Main Event,Team Secret Whales,3,Dire,Mid,Vietnam
+2026 Season World Championship/Main Event,Team Secret Whales,4,Eddie,Bot,Vietnam
+2026 Season World Championship/Main Event,Team Secret Whales,5,Bie,Support,Vietnam
+2026 Season World Championship/Main Event,Team Secret Whales,6,WarHorse,Coach,Taiwan
+2026 Season World Championship/Main Event,Team Secret Whales,7,Ciel (Trần Tiến Thịnh),Coach,Vietnam
+2026 Season World Championship/Main Event,Top Esports,1,369,Top,China
+2026 Season World Championship/Main Event,Top Esports,2,Tian,Jungle,China
+2026 Season World Championship/Main Event,Top Esports,3,Creme,Mid,China
+2026 Season World Championship/Main Event,Top Esports,4,JackeyLove,Bot,China
+2026 Season World Championship/Main Event,Top Esports,5,Zhuo,Support,China
+2026 Season World Championship/Main Event,Top Esports,6,Poppy (Chang Po-Hao),Coach,Taiwan
+2026 Season World Championship/Main Event,Top Esports,7,Xiaobai,Coach,China
+2026 Season World Championship/Play-In,Cloud9,1,Thanatos (Park Seung-gyu),Top,South Korea
+2026 Season World Championship/Play-In,Cloud9,2,Blaber,Jungle,United States
+2026 Season World Championship/Play-In,Cloud9,3,Loki (Lee Sang-min),Mid,South Korea
+2026 Season World Championship/Play-In,Cloud9,4,Tactical,Bot,United States
+2026 Season World Championship/Play-In,Cloud9,5,Vulcan (Philippe Laflamme),Support,Canada
+2026 Season World Championship/Play-In,Cloud9,6,IWDominate,Head Coach,United States
+2026 Season World Championship/Play-In,Cloud9,7,Veigar v2,Assistant Coach,Norway
+2026 Season World Championship/Play-In,Cloud9,8,Arrow,Assistant Coach,South Korea
+2026 Season World Championship/Play-In,Cloud9,9,YamatoCannon,Assistant Coach,Sweden
+2026 Season World Championship/Play-In,FURIA,1,Guigo,Top,Brazil
+2026 Season World Championship/Play-In,FURIA,2,Tatu (Pedro Seixas),Jungle,Brazil
+2026 Season World Championship/Play-In,FURIA,3,Tutsz,Mid,Brazil
+2026 Season World Championship/Play-In,FURIA,4,Ayu (Andrey Saraiva),Bot,Brazil
+2026 Season World Championship/Play-In,FURIA,5,JoJo (Gabriel Dzelme),Support,Brazil
+2026 Season World Championship/Play-In,FURIA,6,furyz,Coach,Brazil
+2026 Season World Championship/Play-In,FURIA,7,Luuukz,Coach,Brazil
+2026 Season World Championship/Play-In,FURIA,8,Lanterninho,Coach,Brazil
+2026 Season World Championship/Play-In,Karmine Corp,1,Canna,Top,South Korea
+2026 Season World Championship/Play-In,Karmine Corp,2,Yike,Jungle,Sweden
+2026 Season World Championship/Play-In,Karmine Corp,3,kyeahoo,Mid,South Korea
+2026 Season World Championship/Play-In,Karmine Corp,4,Caliste,Bot,France
+2026 Season World Championship/Play-In,Karmine Corp,5,Busio,Support,United States
+2026 Season World Championship/Play-In,Karmine Corp,6,Reapered,Coach,South Korea
+2026 Season World Championship/Play-In,Karmine Corp,7,Zeph,Coach,France
+2026 Season World Championship/Play-In,MVK Esports,1,Kratos (Ngô Đức Khánh),Top,Vietnam
+2026 Season World Championship/Play-In,MVK Esports,2,Gury,Jungle,Vietnam
+2026 Season World Championship/Play-In,MVK Esports,3,SanSan,Jungle,Vietnam
+2026 Season World Championship/Play-In,MVK Esports,4,Chika,Mid,Vietnam
+2026 Season World Championship/Play-In,MVK Esports,5,Harky,Bot,Vietnam
+2026 Season World Championship/Play-In,MVK Esports,6,SiuLoong,Support,Vietnam
+2026 Season World Championship/Play-In,MVK Esports,7,SofM,Coach,Vietnam
+2026 Season World Championship/Play-In,MVK Esports,8,BigKoro,Coach,Vietnam
+2026 Season World Championship/Play-In,MVK Esports,9,Suga,Coach,Vietnam
+2027 Season World Championship,,,,,
 Season 1 World Championship,against All authority,1,sOAZ,Top,France
 Season 1 World Championship,against All authority,2,Linak,Jungle,France
 Season 1 World Championship,against All authority,3,MoMa,Mid,Germany
